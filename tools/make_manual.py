@@ -71,6 +71,7 @@ tb = Table(prow, colWidths=[50 * mm, 25 * mm, 95 * mm]); tb.setStyle(TableStyle(
 story += [PageBreak(), Paragraph('Factory presets', H2), Paragraph(esc('Settings not listed use the defaults: Peak 35, Gain 20, Compress, HF Emphasis 0, Mix 100.'), SM), tb,
           PageBreak(), Paragraph('Under the hood', H2)]
 for p in para('Under the hood'): story += [Paragraph(esc(p), B), Spacer(1, 5)]
+story += [Paragraph('About and updates', H2)] + [Paragraph('&bull; ' + esc(t), B) for t in bullets('About and updates')]
 story += [Paragraph('Unsigned installers', H2)] + [Paragraph(esc(p), B) for p in para('Unsigned installers')]
 SimpleDocTemplate(out, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm, bottomMargin=16 * mm, title='LapCat2A manual', author='Studio 87').build(story)
 print('wrote', out)
