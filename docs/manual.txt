@@ -1,7 +1,7 @@
 # Intro
 LapCat2A is a free, open source optical leveling amplifier (VST3 effect) inspired by the classic LA-2A. It is a behaviour model built from published manuals and measurements, not a circuit simulation. Two knobs do the work: Peak Reduction decides how hard the cell is driven, and Gain is make-up after the cell. It was made to thicken supersaw leads and pads, and it also levels vocals, bass and buses.
 
-Free and open source (AGPL-3.0-or-later). It collects nothing and never uses the network. This is a test build: it has not been tried on real Windows, macOS or Linux hosts yet, and the sound has not been tuned by ear.
+Free and open source (AGPL-3.0-or-later). It collects nothing and never uses the network. It has not been tried on real Windows, macOS or Linux hosts yet, and the sound has not been tuned by ear.
 
 # Quick start
 - Put LapCat2A on an audio track and load the preset Start Here.

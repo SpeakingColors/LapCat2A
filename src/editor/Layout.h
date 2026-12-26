@@ -5,7 +5,7 @@ struct Rc { float x, y, w, h; };
 struct KnobCell { const char* id; bool big; Rc cell, lab, knob, val; const char* labText; const char* tip; };
 struct SegBtn { Rc r; const char* text; const char* tip; };
 struct Cap { const char* text; Rc r; };
-constexpr int W = 1100, H = 596;
+constexpr int W = 1100, H = 570;      // the footer strip of the first mockups (26 px) is left out
 constexpr Rc cheekL = { 0.0f, 0.0f, 52.0f, 596.0f };
 constexpr Rc cheekR = { 1048.0f, 0.0f, 52.0f, 596.0f };
 constexpr Rc mainArea = { 52.0f, 0.0f, 996.0f, 596.0f };

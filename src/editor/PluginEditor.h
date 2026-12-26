@@ -15,7 +15,7 @@ public:
     void resetSize();
     void openDialogForTesting (const juce::String& name); // used by tools/snapshot.cpp
 
-    static constexpr int kW = 1100, kH = 596;
+    static constexpr int kW = 1100, kH = 570;
 
 private:
     LapCat2AProcessor& proc;

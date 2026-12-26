@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow rewrites this version from the tag (sed) so menu, installer and release agree.
-project(LapCat2A VERSION 0.1.2)
+project(LapCat2A VERSION 0.1.3)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -26,6 +26,7 @@ juce_add_binary_data(LapAssets SOURCES
 set_target_properties(LapAssets PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 juce_add_plugin(LapCat2A
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/lapcat2a-512.png" ICON_SMALL "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/lapcat2a-256.png"
     COMPANY_NAME "Studio 87"
     PLUGIN_MANUFACTURER_CODE Stu8
     PLUGIN_CODE Lap2

@@ -3,7 +3,7 @@ LapCat2A install, remove and use (works fully offline)
 
 What you get: one VST3 effect plugin, LapCat2A (an optical leveling amplifier). Put it on an audio track.
 It reports 30 samples of latency to your DAW (the 4x oversampling), so the host lines the tracks up.
-This is a TEST BUILD: it has not been tried on real Windows, macOS or Linux hosts yet.
+It has not been tried on real Windows, macOS or Linux hosts yet.
 
 Windows
   Run windows\LapCat2A-Setup.exe. It installs the VST3 plugin for your DAW

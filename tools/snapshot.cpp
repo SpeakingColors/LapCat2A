@@ -106,8 +106,8 @@ static int selfTest (const juce::File& fixture)
     // an editor can be made, resized and deleted
     {
         std::unique_ptr<juce::AudioProcessorEditor> ed (b.createEditor());
-        ed->setSize (440, 238);
-        ed->setSize (1650, 894);
+        ed->setSize (440, 228);
+        ed->setSize (1650, 855);
         check (ed->getWidth() == 1650, "editor creates and resizes");
     }
     if (fixture != juce::File()) bad += fixtureTest (fixture);

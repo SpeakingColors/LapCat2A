@@ -8,7 +8,7 @@ A free, open source, cat-themed optical leveling amplifier (VST3), inspired by t
 <p align="center"><sub>The real plugin window, drawn offscreen by the compiled editor (not the mockup).</sub></p>
 
 ## Status
-Test build (pre-release). The VST3 is built by CI for Windows, macOS and Linux; it has not been tried on real Windows, macOS or Linux hosts yet and the sound has not been tuned by ear. See [ROADMAP.md](ROADMAP.md) for what is measured and what is not.
+The VST3 is built by CI for Windows, macOS and Linux; it has not been tried on real Windows, macOS or Linux hosts yet and the sound has not been tuned by ear. See [ROADMAP.md](ROADMAP.md) for what is measured and what is not.
 
 ## Download
 Get the zip from the [Releases page](https://github.com/SpeakingColors/LapCat2A/releases). One zip holds the Windows installer (.exe), the macOS installer (.pkg), the Linux Flatpak extension and a plain .vst3 tarball, the PDF manual, INSTALL.txt, LICENSE and SHA256SUMS. Everything works offline.
